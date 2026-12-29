@@ -5,7 +5,7 @@ void Presentation() {
     char name[] = "Gabriel";
     char acknowledgements[] = "Fullstack Software Engineer";
     char pos[] = "Software Engineer";
-    char mail[] = "kore@null.net";
+    char mail[] = "gabriel@axurion.co";
 }
 ```
 
