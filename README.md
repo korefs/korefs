@@ -15,7 +15,6 @@ void Presentation() {
 see my [skills](https://github.com/korefs/SKILLS#Skills) that I use and recommend for agentic workflows.
 
 <div> 
-  <a href = "mailto: kore@null.net"><img src="https://img.shields.io/badge/-Contact-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href = "#"><img src="https://img.shields.io/badge/-okore-%fff?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
+  <a href = "mailto: gabriel@axurion.co"><img src="https://img.shields.io/badge/-Contact-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
  
 </div>
