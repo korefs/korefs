@@ -1,0 +1,16 @@
+{
+  "name": "korefs-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.2"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "refresh": "node scripts/build.mjs --refresh"
+  },
+  "dependencies": {
+    "opentype.js": "1.3.4",
+    "simple-icons": "16.42.0"
+  }
+}

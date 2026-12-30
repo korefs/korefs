@@ -1,0 +1,36 @@
+{
+  "user": "korefs",
+  "name": "Gabriel",
+  "tagline": "Full-stack Software Engineer",
+  "email": "gabriel@axurion.co",
+  "accent": "#BDFB61",
+  "stack": ["siRust", "siTypescript", "siReact", "siNodedotjs", "siDotnet", "siCplusplus", "siDocker"],
+  "projects": [
+    {
+      "name": "Ditto",
+      "repo": "Ditto",
+      "lines": ["Hold a key to speak. Release", "to type, entirely offline."]
+    },
+    {
+      "name": "Groova",
+      "repo": "Groova",
+      "lines": ["Listen to YouTube Music", "in sync with friends."]
+    },
+    {
+      "name": "Bloodrop",
+      "repo": "bloodrop",
+      "lines": ["Send files straight from your", "PC to anyone’s browser."]
+    },
+    {
+      "name": "Switch Drive",
+      "repo": "switch-drive",
+      "lines": ["Browse Google Drive on", "your Nintendo Switch."]
+    }
+  ],
+  "achievements": [
+    ["Pull Shark ×3", "128+ merged PRs"],
+    ["Quickdraw", "Closed within 5 min"],
+    ["Pair Extraordinaire", "Co-authored commits"],
+    ["Arctic Code Vault", "2020 contributor"]
+  ]
+}
