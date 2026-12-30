@@ -92,9 +92,9 @@ export function calendar(stats) {
 }
 
 export function footer() {
-  const divider = 76 + measure(profile.user, 42, true);
-  const alt = `${profile.user} — Nice to see you here`;
-  return { alt, image: panel(alt, 1230, 120, label(profile.user, 44, 75, 42, '#fff', true) +
+  const divider = 76 + measure(profile.handle, 42, true);
+  const alt = `${profile.handle} — Nice to see you here`;
+  return { alt, image: panel(alt, 1230, 120, label(profile.handle, 44, 75, 42, '#fff', true) +
     rect(divider, 38, 1, 44, 0, '#383838') + label('Nice to see you here', divider + 32, 71, 30, secondary)) };
 }
 

@@ -21,5 +21,5 @@
 </p>
 
 <p align="center">
-<a href="https://groova.cc/"><img src="assets/cards/footer.svg" width="82%" alt="korefs — Nice to see you here" /></a><a href="https://gist.github.com/korefs"><img src="assets/cards/github.svg" width="9%" alt="GitHub Gists" /></a><a href="mailto:gabriel@axurion.co"><img src="assets/cards/mail.svg" width="9%" alt="Email gabriel@axurion.co" /></a>
+<a href="https://korefs.github.io/"><img src="assets/cards/footer.svg" width="82%" alt="kore — Nice to see you here" /></a><a href="https://gist.github.com/korefs"><img src="assets/cards/github.svg" width="9%" alt="GitHub Gists" /></a><a href="mailto:gabriel@axurion.co"><img src="assets/cards/mail.svg" width="9%" alt="Email gabriel@axurion.co" /></a>
 </p>

@@ -29,7 +29,7 @@ const rows = [
   projects.join(''),
   card('cards/achievements', achievements(), 100, github + '?tab=achievements'),
   card('cards/contributions', calendar(stats)),
-  card('cards/footer', footer(), 82, 'https://groova.cc/') +
+  card('cards/footer', footer(), 82, profile.website) +
     card('cards/github', contact(false), 9, 'https://gist.github.com/' + profile.user) +
     card('cards/mail', contact(true), 9, 'mailto:' + profile.email),
 ];
