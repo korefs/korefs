@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/korefs/Ditto"><img src="assets/projects/ditto.svg" width="50%" alt="Ditto — Hold a key to speak. Release to type, entirely offline." /></a><a href="https://github.com/korefs/Groova"><img src="assets/projects/groova.svg" width="50%" alt="Groova — Listen to YouTube Music in sync with friends." /></a><a href="https://github.com/korefs/AXCODE"><img src="assets/projects/axcode.svg" width="50%" alt="AXCode — Run Codex and Claude Code side by side." /></a><a href="https://github.com/korefs/switch-drive"><img src="assets/projects/switch-drive.svg" width="50%" alt="Switch Drive — Browse Google Drive on your Nintendo Switch." /></a>
+<a href="https://github.com/korefs/Ditto"><img src="assets/projects/ditto.svg" width="50%" alt="Ditto — Hold a key to speak. Release to type, entirely offline." /></a><a href="https://github.com/korefs/Groova"><img src="assets/projects/groova.svg" width="50%" alt="Groova — Listen to YouTube Music in sync with friends." /></a><a href="https://github.com/korefs/AXCODE"><img src="assets/projects/axcode.svg" width="50%" alt="AXCode — One workspace for all your coding agents." /></a><a href="https://github.com/korefs/switch-drive"><img src="assets/projects/switch-drive.svg" width="50%" alt="Switch Drive — Browse Google Drive on your Nintendo Switch." /></a>
 </p>
 
 <p align="center">
