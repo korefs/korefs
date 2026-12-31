@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { accent, base, circle, group, label, palette, rect, svg } from './svg.mjs';
 import { sky } from './landscape.mjs';
 
-// The Ditto and Bloodrop screenshots are from the public docs in their respective repositories.
+// The Ditto and AXCode screenshots are from the public docs in their respective repositories.
 function screenshot(name) {
   const data = readFileSync(`assets/screens/${name}.png`).toString('base64');
   return `<image width="600" height="366" preserveAspectRatio="xMidYMid slice" href="data:image/png;base64,${data}"/>`;
@@ -72,7 +72,7 @@ function drive() {
   ${rect(132, 258, 336, 1, 0, '#444') + label('B   Back      A   Open', 362, 278, 11)}`;
 }
 
-const screens = { Ditto: () => screenshot('ditto'), Groova: player, bloodrop: () => screenshot('bloodrop'), 'switch-drive': drive };
+const screens = { Ditto: () => screenshot('ditto'), Groova: player, AXCODE: () => screenshot('axcode'), 'switch-drive': drive };
 
 export function projectCard(project, index, alt) {
   const body = `<clipPath id="tile">${rect(0, 0, 1200, 630, 26, '#fff')}</clipPath>
