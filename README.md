@@ -1,7 +1,7 @@
 <!-- Generated from profile.json. Run npm ci, then npm run build. -->
 
 <p align="center">
-<img src="assets/cards/hero.svg" width="100%" alt="Gabriel, Full-stack Software Engineer. 812 commits, 36 stars, 90 repos, 33 GitHub followers, 10 public gists" />
+<img src="assets/cards/hero.svg" width="100%" alt="Gabriel, Full-stack Software Engineer. 858 commits, 38 stars, 91 repos, 33 GitHub followers, 10 public gists" />
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-<img src="assets/cards/contributions.svg" width="100%" alt="3,435 contributions in the last year" />
+<img src="assets/cards/contributions.svg" width="100%" alt="3,488 contributions in the last year" />
 </p>
 
 <p align="center">
